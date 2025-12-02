@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pr-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <h1>Lista de Tarefas</h1>
+      <div class="input-area">
+        <input type="text" id="botao" placeholder="Adicione uma tarefa" />
+        <button id="botao">Adicionar</button>
+      </div>
+    </header>
+    <section class="filte">
+      <button data-filter="all" class="filter-btn active">Todas</button>
+      <button data-filter="completed" class="filter-btn">Completas</button>
+      <button data-filter="uncompleted" class="filter-btn">Pendentes</button>
+    </section>
+    <main>
+      <ul class="task-list"></ul>
+      <li class="task-item">
+        <input type="checkbox" class="task-check" />
+        <span class="task-text">Exemplo de tarefa</span>
+        <button class="edit-btn">Editar</button>
+        <button class="delete-btn">Excluir</button>
+      </li>
+    </main>
+    <script src="script.js"></script>
+    <footer>
+      <p>Tarefas Pendentes: <span id="pendingCount">0</span></p>
+      <button id="clearCompletedBtn">Limpar Concluídas</button>
+    </footer>
+  </body>
+</html>
